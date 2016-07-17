@@ -2,7 +2,7 @@
 
 ## Installation Instructions
 1. Download the repo [ManageIQ Repository](https://github.com/hoizi/ManageIQ/archive/master.zip).
-2. Extract the zip file to your desktop.
+2. Extract the zip file.
 
 ### Import the hoizi Domain
 1. Withing the zip file find the zip of the hoizi directory and all of its contents.
