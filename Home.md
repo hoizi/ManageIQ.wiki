@@ -11,3 +11,9 @@
 4. When complete navigate to Automate / Explorer and you should see the hoizi Domain.
 5. You will need to edit the domain and check the "enable" box or copy the parts you need to your domain.
 6. The code is ready to use!
+
+### Import the Add Custom Attribute Service Dialog
+1. In the directory Service_Dialog find the AddCustomAttribute.yml file.
+2. Log into your CloudForms/ManageIQ appliance and navigate to Automate / Customization / Import/Export.
+3. Upload the AddCustomAttribute.yml. This may take a few seconds.
+4. Create and configure the button under Buttons / VM and Instance.
